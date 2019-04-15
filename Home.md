@@ -1,5 +1,5 @@
 # OOO-Wiki
-Out of Orbit Robotics' very own documentation beast, written by students, for students.
+Out of Orbit Robotics' very own documentation beast
 
 Topic Sections:
 [Software](Software/Software.md)
