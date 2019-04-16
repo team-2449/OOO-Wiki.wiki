@@ -11,7 +11,7 @@ The first part of this is opening the sample code in VSCode.  VSCode a piece of 
 
 1. Open VSCode
 2. Open up a folder where you want to keep your project
-3. Download [the sample code](FirstProgram.java), and save it into the folder that you opened.
+3. Download [the sample code](https://github.com/team-2449/OOO-Wiki/blob/master/samplecode/FirstProgram/FirstProgram.java), and save it into the folder that you opened.
 4. Open `FirstProgram.java` and look through it.  Notes about it will be included in its comments.
 
 ## Compiling and Executing the Sample Code
