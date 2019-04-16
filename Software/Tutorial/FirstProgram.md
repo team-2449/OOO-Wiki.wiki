@@ -12,16 +12,16 @@ The first part of this is opening the sample code in VSCode.  VSCode a piece of 
 1. Open VSCode
 2. Open up a folder where you want to keep your project
 3. Download [the sample code](FirstProgram.java), and save it into the folder that you opened.
-4. Open FirstProgram.java and look through it.  Notes about it will be included in its comments.
+4. Open `FirstProgram.java` and look through it.  Notes about it will be included in its comments.
 
 ## Compiling and Executing the Sample Code
 
 This will teach you to first __compile__ the code, which takes the code, written in english, and converts it into something that the computer can read, which is called Java Bytecode.  You will the __execute__ the code, which will take the compiled code and run it.
 
 1. Press ctrl+shift+p in VSCode to open the command palette.
-2. Type "Toggle Integrated Terminal" to open up the integrated terminal.  You should now see a terminal window.
-3. Type "javac FirstProgram.java" without quotes, and press enter. This will use the Java Compiler (javac) to turn the human-readable file into a computer-readable file.
-4. Type "java FirstProgram" without quotes, and press enter.  This tells the computer to look for the "main" section of FirstProgram and run it.
+2. Type `Toggle Integrated Terminal` to open up the integrated terminal.  You should now see a terminal window.
+3. Type `javac FirstProgram.java` and press enter. This will use the Java Compiler (javac) to turn the human-readable file into a computer-readable file.
+4. Type `java FirstProgram` and press enter.  This tells the computer to look for the "main" section of FirstProgram and run it.
 5. If everything went correctly, you should see the output of FirstProgram in your terminal.  If not, you should have seen an error message somewhere.  Copy and paste it into google and see what comes up.  Programming isn't easy, and often doesn't work the first time.  Keep trying, ask Mentor Alex or your friends, and don't give up.
 
 ## Modifying FirstProgram
