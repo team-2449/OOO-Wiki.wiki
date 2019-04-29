@@ -14,7 +14,7 @@ This step might be a bit confusing, and can be a bit challenging.  What you are 
 2. Switch to "Advanced" tab ⇒ Click "Environment Variables" button.
 3. Under "System Variables" (the bottom pane), scroll down to select variable "Path" ⇒ Click "Edit...".
 4. You shall see a TABLE listing all the existing PATH entries (if not, goto next step). Click "New" ⇒ Click "Browse" and navigate to your JDK's "bin" directory, i.e., "c:\Program Files\Java\jdk-12.0.{x}\bin", where {x} is your installation update number ⇒ Select "Move Up" to move this entry all the way to the TOP.
-5. Log out and log back in to apply changes
+5. Reboot to apply changes.
 
 ## Install Visual Studio Code
 If you already have Visual Studio Code, you can skip this.  If you have Eclipse, I highly recommend switching to VSCode, not just because it is now the FRC Standard, but I also recommend it personally, and use it for almost all of my work.  If you have no idea what I am talking about, follow these instructions.
