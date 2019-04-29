@@ -10,7 +10,7 @@ You still need to do this if you think that you have java installed on your mach
 ## Configuring your Java PATH
 This step might be a bit confusing, and can be a bit challenging.  What you are doing is telling your computer exactly where the Java stuff you just installed is located.  Normally when you install software, it will do this automatically, but Java leaves it up to the developer to tell the computer where their "main" version is located in case they choose to install more than one version.  We want your main version to be the one you just installed.  I am not on windows, so I copied these instructions.  Let me know if they don't work.
 
-1. Launch "Control Panel" ⇒ (Optional) "System and Security" ⇒ "System" ⇒ Click "Advanced system settings" on the left pane.
+1. Launch "Control Panel" ⇒ "System and Security" ⇒ "System" ⇒ Click "Advanced system settings" on the left pane.
 2. Switch to "Advanced" tab ⇒ Click "Environment Variables" button.
 3. Under "System Variables" (the bottom pane), scroll down to select variable "Path" ⇒ Click "Edit...".
 4. You shall see a TABLE listing all the existing PATH entries (if not, goto next step). Click "New" ⇒ Click "Browse" and navigate to your JDK's "bin" directory, i.e., "c:\Program Files\Java\jdk-12.0.{x}\bin", where {x} is your installation update number ⇒ Select "Move Up" to move this entry all the way to the TOP.
