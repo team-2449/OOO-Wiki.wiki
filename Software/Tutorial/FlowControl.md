@@ -39,7 +39,7 @@ a|y
 true|false
 false|true
 
-###Other Test Functions
+### Other Test Functions
 `a < b` - Used to see if number a is less than number b
 `a > b` - Used to see if number a is greater than number b
 `a <= b` - Used to see if number a is less than or equal to number b
@@ -48,7 +48,7 @@ false|true
 `a != b` - Used to see if two numbers, or two booleans are not the same.  __Does not work on Strings__
 
 
-###Flow control structures
+### Flow control structures
 These flow control structures all make decisions based on a boolean.
 
 if - else:
@@ -73,7 +73,7 @@ do{
 } while(condition);
 ```
 
-#Assignment
+# Assignment
 
-##Sample Code
+## Sample Code
 Download the sample code [here](https://github.com/team-2449/OOO-Wiki/raw/master/samplecode/FlowControl/FlowControl.java).  It is some very basic code to quickly demonstrate flow control.  Try modifying the comparisons and playing with boolean expressons to see how they all work.  Especially try combining multiple comparisons together with boolean expressions.  Add more variables if you have to.
