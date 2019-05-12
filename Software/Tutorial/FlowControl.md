@@ -40,12 +40,12 @@ true|false
 false|true
 
 ### Other Test Functions
-`a < b` - Used to see if number a is less than number b
-`a > b` - Used to see if number a is greater than number b
-`a <= b` - Used to see if number a is less than or equal to number b
-`a >= b` - Used to see if number a is greater than or equal to number b
-`a == b` - Used to see if two numbers, or two booleans are the same.  __Does not work on Strings__
-`a != b` - Used to see if two numbers, or two booleans are not the same.  __Does not work on Strings__
+- `a < b` - Used to see if number a is less than number b
+- `a > b` - Used to see if number a is greater than number b
+- `a <= b` - Used to see if number a is less than or equal to number b
+- `a >= b` - Used to see if number a is greater than or equal to number b
+- `a == b` - Used to see if two numbers, or two booleans are the same.  __Does not work on Strings__
+- `a != b` - Used to see if two numbers, or two booleans are not the same.  __Does not work on Strings__
 
 
 ### Flow control structures
