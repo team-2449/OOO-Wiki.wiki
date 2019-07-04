@@ -5,4 +5,5 @@ These instruction pages are for a basic programming tutorial that will familiari
 ## Step by step instructions
 0. [Installing Software](TutorialInstall)
 1. [Creating your First Program](FirstProgram)
-2. [FlowControl](FlowControl)
+2. [Flow Control](FlowControl)
+3. [Functions](Functions)
