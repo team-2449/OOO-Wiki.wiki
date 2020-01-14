@@ -23,7 +23,7 @@ This will teach you to first __compile__ the code, which takes the code, written
 2. Type `Toggle Integrated Terminal` to open up the integrated terminal.  You should now see a terminal window.
 3. Type `javac FirstProgram.java` and press enter. This will use the Java Compiler (javac) to turn the human-readable file into a computer-readable file.
 4. Type `java FirstProgram` and press enter.  This tells the computer to look for the "main" section of FirstProgram and run it.
-5. If everything went correctly, you should see the output of FirstProgram in your terminal.  If not, you should have seen an error message somewhere.  Copy and paste it into google and see what comes up.  Programming isn't easy, and often doesn't work the first time.  Keep trying, ask Mentor Alex or your friends, and don't give up.
+5. If everything went correctly, you should see the output of FirstProgram in your terminal.  If not, you should have seen an error message somewhere.  Copy and paste it into google and see what comes up.  Programming isn't easy, and often doesn't work the first time.  Keep trying.
 
 ## Modifying FirstProgram
 
