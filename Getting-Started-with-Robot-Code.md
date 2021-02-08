@@ -39,4 +39,9 @@ These functions correspond to different robot modes:
  - `test*` functions run when the test game mode is started
  - `robot*` functions run regardless of game mode
 
-Whenever the game mode is switched, the corresponding `*Init` function is run once.  When this function is finished, the corresponding `*Periodic` function is run in a loop.  
+Whenever the game mode is switched, the corresponding `*Init` function is run once.  When this function is finished, the corresponding `*Periodic` function is run.  Once this function finishes, it will automatically run again.  This automatically creates a loop, so code within this function is run over and over again as fast as the robot can.
+
+# Reading Controller Data
+In FRC, controller data can be read from the driver station using the `Joystick` class.  I find the naming a bit confusing, to be clear, this class covers both the buttons and the sticks (referred to as axes) of a controller.  When you need to implement something new in code (this goes for FRC as well as any other code you ever write), the first place to look is documentation.  Java has a particular documentation format called Javadoc.  Open up the Javadoc for the `Joystick` class [here](https://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/Joystick.html).
+
+## Importing
