@@ -11,3 +11,4 @@ The following tutorials __do not__ require a robot to complete.  They serve as a
 
 ### Robot Basics
 The following tutorials __do__ require access to a robot to complete.  These serve as an intro to robotics programming, and combined with the getting started tutorials, should be enough to get a basic robot running.
+0. [Getting Started with Robot Code](Getting-Started-with-Robot-Code) - Covers setting up a new robot project and creating drive code.
