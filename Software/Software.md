@@ -1,6 +1,13 @@
 # Out of Orbit Software Wiki
-This is here to document the hows and whys of programming an FRC robot, from very simple, to very advanced topics.  If you are completely new, head to the [Getting Started Section](GettingStarted)
+This is here to document the hows and whys of programming an FRC robot, from very simple, to more advanced topics.
 
-## Sections
- - [Safety](SoftwareSafety) - A quick rundown of how to be safe when programming.  Start here.
- - [Getting Started](GettingStarted) - Basic programming tutorials for someone who has never worked on programming before.  Does not require a robot.
+## Tutorials
+### Getting Started
+The following tutorials __do not__ require a robot to complete.  They serve as a very quick introduction to Java programming, and are the starting point for anybody completely new to programming.
+0. [Installing Software](TutorialInstall)
+1. [Creating your First Program](FirstProgram)
+2. [Flow Control](FlowControl)
+3. [Functions](Functions)
+
+### Robot Basics
+The following tutorials __do__ require access to a robot to complete.  These serve as an intro to robotics programming, and combined with the getting started tutorials, should be enough to get a basic robot running.
