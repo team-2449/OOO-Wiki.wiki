@@ -18,4 +18,4 @@ The following tutorials __do__ require access to a robot to complete, and should
 ### Advanced Topics
 The following tutorials __do not__ require a robot to complete.  They serve as individual topics courses to teach various ideas.  These courses do not need to be completed in any particular order.
 
-0. [PID](PID)
+0. [PID Control](PIDControl)
