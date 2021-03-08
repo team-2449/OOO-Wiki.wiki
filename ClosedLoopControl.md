@@ -1,1 +1,5 @@
 # Closed-Loop Control
+
+Closed-loop control is the process of using sensors to make decisions about how to set the output of a system.  Normally, I would implement this tutorial on some sort of hardware system, but I think that a pure-software tutorial is a good way for y'all to get to experiment without having to worry about breaking things.  Anyways, with no robot in sight, let's do some imagining.  These concepts apply to all sorts of things (in the scope of robotics, mostly motors), but I think the easiest way to start off is to think about ovens.  Imagine you are trying to hold a specific temperature in an oven, just by setting the strength of the heater.  This is impossible, since depending on the temperature of the room, or how much heat is leaking, you can't just set a specific power output and expect the oven to reach a certain temperature.  The oven needs a thermometer inside to tell it how hot the oven actually is, so that it can adjust appropriately.  This lesson will get into the math and software that controls that.
+
+## Bang-Bang Control
